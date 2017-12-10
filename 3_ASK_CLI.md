@@ -133,15 +133,15 @@ https://developer.amazon.com/edw/home.html#/skills
 
 Skillの一覧から、 `house maid` のskillを選択します。
 
-![developer console skill list](https://github.com/sparkgene/alexa-cli/raw/master/docs/developer-console.png)
+![developer console skill list](images/developer-console.png)
 
 左側のメニューで `テスト` を選択
 
-![skill menu](https://github.com/sparkgene/alexa-cli/raw/master/docs/ask-skill.png)
+![skill menu](images/ask-skill.png)
 
 `無効` になっているのを '有効' に変更
 
-![skill test](https://github.com/sparkgene/alexa-cli/raw/master/docs/ask-skill-test.png)
+![skill test](images/ask-skill-test.png)
 
 ### skillをシミュレート
 
@@ -250,6 +250,6 @@ Skillを呼び出して、応答する部分まで出来上がりました。
 
 `tell house maid i am home`
 
-![skill test console](https://github.com/sparkgene/alexa-cli/raw/master/docs/ask-test-console-1.png)
+![skill test console](images/ask-test-console-1.png)
 
 以上で、Skillの作成が終わりました。
