@@ -253,3 +253,7 @@ Skillを呼び出して、応答する部分まで出来上がりました。
 ![skill test console](images/ask-test-console-1.png)
 
 以上で、Skillの作成が終わりました。
+
+---
+
+[Skillの作成](3_ASK_CLI)　　[日本語化](4_Japanese)

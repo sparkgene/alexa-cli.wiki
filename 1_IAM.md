@@ -140,3 +140,7 @@ aws iam list-attached-role-policies \
 ```
 
 以上でRoleの準備は終了です。
+
+---
+
+[Home](Home)　　[Lambdaの作成](2_lambda)

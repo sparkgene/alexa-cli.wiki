@@ -97,3 +97,7 @@ aws lambda add-permission \
 ```
 
 以上でLambdaの準備が完了です
+
+---
+
+[Lambdaの作成](2_lambda)　　[Skillの作成](3_ASK_CLI)
