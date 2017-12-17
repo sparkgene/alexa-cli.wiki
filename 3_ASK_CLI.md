@@ -98,7 +98,7 @@ ask api get-skill -s ${ASK_SKILL_ID}
 modelの作成では、このような発話とskill内の機能の呼び出しを関連付ける情報を登録します。
 
 ```
-ask api update-model -s ${ASK_SKILL_ID} -l ${ASK_DEFAULT_DEVICE_LOCALE} -f ask/model-1.json
+ask api update-model -s ${ASK_SKILL_ID} -l ${ASK_DEFAULT_DEVICE_LOCALE} -f ask/model.json
 ```
 
 ### 結果
